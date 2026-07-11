@@ -10,32 +10,26 @@ The project was developed as part of the technical assessment for the **Angular 
 
 # Live Demo
 
-> **Deployment:** *(Add your Vercel URL here after deployment)*
-
-Example:
-
-https://techstore.vercel.app
+**Deployment:**
+https://techstore-black.vercel.app
 
 ---
 
 # GitHub Repository
 
-> **Repository:** *(Add your GitHub repository URL here)*
-
-Example:
-
-https://github.com/yourusername/techstore
+**Repository:**
+https://github.com/Namithaseelam/techstore.git
 
 ---
 
 # Tech Stack
 
-* Next.js 15 (App Router)
-* React 19
+* Next.js (App Router)
+* React
 * TypeScript
 * Bootstrap 5
 * Bootstrap Icons
-* Context API
+* React Context API
 * Next.js Image Optimization
 * ESLint
 
@@ -58,41 +52,41 @@ https://github.com/yourusername/techstore
 * Search functionality
 * Category filtering
 * Product sorting
-* Responsive cards
+* Responsive product cards
 
 ---
 
 ## Product Details
 
-* Product image
-* Product description
-* Brand
+* Product Image
+* Product Description
+* Brand Information
 * Category
 * Rating
-* Stock
-* Specifications
+* Stock Availability
+* Product Specifications
 * Related Products
-* Add to Cart
+* Add to Cart functionality
 
 ---
 
 ## Cart
 
-* Add products
-* Increase quantity
-* Decrease quantity
-* Remove products
+* Add Products
+* Increase Quantity
+* Decrease Quantity
+* Remove Products
 * Clear Cart
 * Order Summary
-* Total Price calculation
-* Cart count in Navbar
+* Total Price Calculation
+* Dynamic Cart Count in Navbar
 
 ---
 
 ## Checkout
 
-* Mock checkout flow
-* Success page
+* Mock Checkout Flow
+* Order Success Page
 * Cart cleared after successful checkout
 
 ---
@@ -102,7 +96,7 @@ https://github.com/yourusername/techstore
 * User Login
 * Guest Login
 * Logout
-* User information stored in Local Storage
+* User information persisted using Local Storage
 
 ---
 
@@ -121,7 +115,7 @@ https://github.com/yourusername/techstore
 * Contact Information
 * Contact Form
 * Success Message
-* Form Reset after Submission
+* Automatic Form Reset after submission
 
 ---
 
@@ -131,15 +125,14 @@ The project follows Next.js SEO best practices.
 
 Implemented features include:
 
-* Dynamic Metadata
-* Page Titles
+* Dynamic Metadata API
+* Dynamic Page Titles
 * Meta Descriptions
 * Semantic HTML
-* Heading Hierarchy (H1, H2, H3)
+* Proper Heading Hierarchy (H1, H2, H3)
 * robots.ts
 * sitemap.ts
 * Open Graph Metadata
-* Metadata API
 
 ---
 
@@ -152,7 +145,7 @@ The application has been tested for:
 * Laptops
 * Desktop Screens
 
-Bootstrap Grid System has been used throughout the application.
+Bootstrap Grid System has been used throughout the application to ensure responsiveness.
 
 ---
 
@@ -202,7 +195,7 @@ public/
 The project follows a modular component architecture.
 
 * Reusable Components
-* Context API for State Management
+* React Context API for State Management
 * Utility Functions
 * JSON-based Mock Data
 * TypeScript Interfaces
@@ -218,7 +211,7 @@ React Context API is used for:
 * Authentication
 * Shopping Cart
 
-This avoids unnecessary prop drilling and keeps the application scalable.
+This approach avoids unnecessary prop drilling and keeps the application scalable and maintainable.
 
 ---
 
@@ -226,7 +219,7 @@ This avoids unnecessary prop drilling and keeps the application scalable.
 
 Implemented using the Next.js App Router.
 
-Routes include:
+Available Routes:
 
 * /
 * /products
@@ -243,7 +236,7 @@ Routes include:
 
 Since backend APIs were not available, the application uses static JSON files located inside the `data` folder.
 
-Example:
+Files used:
 
 * products.json
 * team.json
@@ -255,7 +248,7 @@ Example:
 ## 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Namithaseelam/techstore.git
 ```
 
 ---
@@ -282,9 +275,11 @@ npm install
 npm run dev
 ```
 
-Open:
+Open your browser and visit:
 
+```
 http://localhost:3000
+```
 
 ---
 
@@ -304,7 +299,7 @@ npm start
 
 ---
 
-## 7. Lint
+## 7. Run ESLint
 
 ```bash
 npm run lint
@@ -314,19 +309,25 @@ npm run lint
 
 # AI Tools Used
 
-The following AI tools were used to assist development:
+The following AI tool was used to assist during development:
 
-* ChatGPT (OpenAI)
+**ChatGPT (OpenAI)**
 
-  * Project architecture
-  * Component planning
-  * Next.js guidance
-  * TypeScript support
-  * SEO implementation
-  * Code optimization
-  * Documentation assistance
+Used for:
 
-AI assistance was used to accelerate development while all implementation, integration, debugging, testing, and project organization were completed and verified during development.
+* Project planning
+* Folder structure design
+* Next.js App Router guidance
+* TypeScript implementation
+* Component architecture
+* Context API implementation
+* SEO recommendations
+* Debugging assistance
+* Code optimization
+* README documentation
+* Deployment guidance
+
+AI was used as a development assistant for planning, learning, debugging, and documentation. All generated suggestions were reviewed, integrated, tested, and adapted before inclusion in the final project.
 
 ---
 
@@ -334,12 +335,12 @@ AI assistance was used to accelerate development while all implementation, integ
 
 * Used Next.js App Router for modern routing.
 * Chose TypeScript for improved type safety and maintainability.
-* Implemented Context API for authentication and cart state management.
-* Used reusable UI components to reduce duplication.
-* Followed modular folder structure for scalability.
-* Used Bootstrap for rapid responsive UI development.
+* Implemented React Context API for authentication and shopping cart state management.
+* Created reusable UI components to reduce duplication.
+* Followed a modular folder structure for better scalability.
+* Used Bootstrap 5 for responsive and consistent UI development.
 * Stored mock application data in JSON files to simulate backend APIs.
-* Used Local Storage to persist authentication and shopping cart state.
+* Used Local Storage to persist authentication and shopping cart data.
 
 ---
 
@@ -347,7 +348,7 @@ AI assistance was used to accelerate development while all implementation, integ
 
 The project follows software engineering best practices:
 
-* Single Responsibility Principle
+* Single Responsibility Principle (SRP)
 * Reusable Components
 * Separation of Concerns
 * DRY (Don't Repeat Yourself)
@@ -357,39 +358,39 @@ The project follows software engineering best practices:
 
 # Assumptions
 
-* Backend APIs were not available.
+* Backend APIs were unavailable.
 * Authentication is simulated using Local Storage.
 * Checkout is a mock implementation.
 * Payment processing is simulated.
-* Product data is stored in static JSON files.
+* Product data is loaded from static JSON files.
 * Team member images use publicly available placeholder image services.
 
 ---
 
 # Limitations
 
-* No real backend integration.
-* No payment gateway.
-* No database persistence.
-* No user registration.
-* No order history.
-* Authentication is client-side only.
+* No real backend integration
+* No payment gateway integration
+* No database persistence
+* No user registration
+* No order history
+* Client-side authentication only
 
 ---
 
 # Future Enhancements
 
-* Backend API integration
+* Backend API Integration
 * JWT Authentication
 * User Registration
-* Wishlist
-* Product Reviews
+* Wishlist Feature
+* Product Reviews & Ratings
 * Order History
 * Payment Gateway Integration
 * Admin Dashboard
 * Product Pagination
 * Product Recommendations
-* Dark Mode
+* Dark Mode Support
 * Unit Testing
 * End-to-End Testing
 
@@ -410,4 +411,10 @@ The project follows software engineering best practices:
 
 **Namitha Seelam**
 
-Built as part of the technical assignment for the Angular & Next.js Developer position.
+GitHub: https://github.com/Namithaseelam
+
+Project Repository: https://github.com/Namithaseelam/techstore.git
+
+Live Demo: https://techstore-black.vercel.app
+
+Built as part of the technical assignment for the **Angular & Next.js Developer** position at **Revalsys Technologies**.

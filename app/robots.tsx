@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
     },
 
-    sitemap: "https://techstore.vercel.app/sitemap.xml",
+    sitemap: "https://techstore-black.vercel.app/sitemap.xml",
   };
 }

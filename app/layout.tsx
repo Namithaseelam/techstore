@@ -23,7 +23,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://techstore.vercel.app"),
+  metadataBase: new URL("https://techstore-black.vercel.app"),
 
   title: {
     default: "TechStore",

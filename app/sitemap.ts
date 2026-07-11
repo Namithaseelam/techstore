@@ -1,21 +1,24 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = "https://techstore-black.vercel.app";
+
   return [
     {
-      url: "https://techstore.vercel.app",
+      url: `${baseUrl}/`,
+      priority: 1,
     },
-
     {
-      url: "https://techstore.vercel.app/products",
+      url: `${baseUrl}/products`,
+      priority: 0.9,
     },
-
     {
-      url: "https://techstore.vercel.app/about",
+      url: `${baseUrl}/about`,
+      priority: 0.8,
     },
-
     {
-      url: "https://techstore.vercel.app/contact",
+      url: `${baseUrl}/contact`,
+      priority: 0.8,
     },
   ];
 }

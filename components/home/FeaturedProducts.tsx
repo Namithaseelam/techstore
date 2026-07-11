@@ -1,9 +1,11 @@
 import ProductGrid from "@/components/product/ProductGrid";
-import { getFeaturedProducts } from "@/utils/getFeaturedProducts";
+import {
+    getFeaturedProducts
+} from "@/utils/productService";
 import { getAllProducts } from "@/utils/productService";
 
 export default function FeaturedProducts() {
-  const featuredProducts = getFeaturedProducts(getAllProducts());
+  const featuredProducts = getFeaturedProducts();
 
   return (
     <section className="py-5">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Hero() {
@@ -20,7 +21,14 @@ export default function Hero() {
           </div>
 
           <div className="col-lg-6 text-center">
-            <img src="/images/hero.png" className="img-fluid" alt="Hero" />
+            <Image
+              src="https://picsum.photos/600/500"
+              alt="TechStore Hero"
+              width={600}
+              height={500}
+              className="img-fluid"
+              priority
+            />
           </div>
         </div>
       </div>

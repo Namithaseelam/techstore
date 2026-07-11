@@ -6,6 +6,7 @@ import "bootstrap-icons/font/bootstrap-icons.css";
 import BootstrapClient from "@/components/layout/BootstrapClient";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { AuthProvider } from "@/context/AuthContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,16 +31,19 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      data-scroll-behavior="smooth"
+      className={`${geistSans.variable} ${geistMono.variable}`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="d-flex flex-column min-vh-100">
         <BootstrapClient />
 
-        <Navbar />
+        <AuthProvider>
+          <Navbar />
 
-        <main className="flex-grow-1">{children}</main>
+          <main className="flex-grow-1">{children}</main>
 
-        <Footer />
+          <Footer />
+        </AuthProvider>
       </body>
     </html>
   );

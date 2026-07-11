@@ -12,7 +12,11 @@ interface ProductCardProps {
 }
 
 export default function ProductCard({ product }: ProductCardProps) {
-  const { addToCart } = useCart();
+  const { cart, addToCart } = useCart();
+
+  const cartItem = cart.find((item) => item.product.slug === product.slug);
+
+  const quantity = cartItem?.quantity ?? 0;
 
   return (
     <div className="card h-100 shadow-sm">
@@ -55,7 +59,8 @@ export default function ProductCard({ product }: ProductCardProps) {
             onClick={() => addToCart(product)}
           >
             <i className="bi bi-cart-plus me-2"></i>
-            Add to Cart
+
+            {quantity > 0 ? `Added (${quantity})` : "Add to Cart"}
           </button>
         </div>
       </div>

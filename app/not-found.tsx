@@ -2,16 +2,16 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <section className="container py-5 text-center">
-      <h1 className="display-1">404</h1>
+    <div className="container text-center py-5">
+      <h1 className="display-1 fw-bold">404</h1>
 
       <h2>Page Not Found</h2>
 
-      <p>The page you requested doesn't exist.</p>
+      <p className="text-muted">The page you're looking for doesn't exist.</p>
 
       <Link href="/" className="btn btn-primary">
-        Go Home
+        Back to Home
       </Link>
-    </section>
+    </div>
   );
 }

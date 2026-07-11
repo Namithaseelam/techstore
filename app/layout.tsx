@@ -23,11 +23,37 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://techstore.vercel.app"),
+
   title: {
     default: "TechStore",
     template: "%s | TechStore",
   },
-  description: "Premium Electronics Store",
+
+  description: "Premium electronics store built with Next.js and TypeScript.",
+
+  keywords: ["Next.js", "TypeScript", "Electronics", "Bootstrap", "TechStore"],
+
+  authors: [
+    {
+      name: "Namitha Seelam",
+    },
+  ],
+
+  creator: "Namitha Seelam",
+
+  openGraph: {
+    title: "TechStore",
+
+    description: "Premium Electronics Store",
+
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

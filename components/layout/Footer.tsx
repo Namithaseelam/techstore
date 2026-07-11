@@ -1,53 +1,128 @@
 import Link from "next/link";
 
 export default function Footer() {
-  return (
-    <footer className="bg-dark text-white mt-auto py-5">
-      <div className="container">
-        <div className="row">
-          <div className="col-md-6">
-            <h4>TechStore</h4>
+  const currentYear = new Date().getFullYear();
 
-            <p>Your trusted destination for premium electronics.</p>
+  return (
+    <footer className="bg-dark text-light mt-auto pt-5 pb-3">
+      <div className="container">
+        <div className="row gy-4">
+          {/* Company */}
+
+          <div className="col-lg-4">
+            <h4 className="fw-bold mb-3">TechStore</h4>
+
+            <p className="text-secondary">
+              TechStore is your one-stop destination for premium electronics,
+              laptops, smartphones and accessories. We are committed to
+              delivering genuine products with outstanding customer service.
+            </p>
+
+            <div className="mt-3">
+              <i className="bi bi-facebook fs-4 me-3"></i>
+
+              <i className="bi bi-instagram fs-4 me-3"></i>
+
+              <i className="bi bi-linkedin fs-4 me-3"></i>
+
+              <i className="bi bi-twitter-x fs-4"></i>
+            </div>
           </div>
 
-          <div className="col-md-3">
-            <h5>Quick Links</h5>
+          {/* Quick Links */}
+
+          <div className="col-lg-2">
+            <h5 className="mb-3">Quick Links</h5>
 
             <ul className="list-unstyled">
-              <li>
-                <Link href="/" className="text-white">
+              <li className="mb-2">
+                <Link href="/" className="text-decoration-none text-secondary">
                   Home
                 </Link>
               </li>
 
-              <li>
-                <Link href="/products" className="text-white">
+              <li className="mb-2">
+                <Link
+                  href="/products"
+                  className="text-decoration-none text-secondary"
+                >
                   Products
                 </Link>
               </li>
 
-              <li>
-                <Link href="/about" className="text-white">
-                  About
+              <li className="mb-2">
+                <Link
+                  href="/about"
+                  className="text-decoration-none text-secondary"
+                >
+                  About Us
+                </Link>
+              </li>
+
+              <li className="mb-2">
+                <Link
+                  href="/contact"
+                  className="text-decoration-none text-secondary"
+                >
+                  Contact
                 </Link>
               </li>
             </ul>
           </div>
 
-          <div className="col-md-3">
-            <h5>Contact</h5>
+          {/* Customer Support */}
 
-            <p>Email:</p>
+          <div className="col-lg-3">
+            <h5 className="mb-3">Customer Support</h5>
 
-            <p>support@techstore.com</p>
+            <p className="text-secondary mb-2">
+              <i className="bi bi-envelope me-2"></i>
+              support@techstore.com
+            </p>
+
+            <p className="text-secondary mb-2">
+              <i className="bi bi-telephone me-2"></i>
+              +91 98765 43210
+            </p>
+
+            <p className="text-secondary">
+              <i className="bi bi-clock me-2"></i>
+              Mon - Sat (9 AM - 7 PM)
+            </p>
+          </div>
+
+          {/* Address */}
+
+          <div className="col-lg-3">
+            <h5 className="mb-3">Office</h5>
+
+            <p className="text-secondary">
+              <i className="bi bi-geo-alt me-2"></i>
+              HITEC City,
+              <br />
+              Hyderabad,
+              <br />
+              Telangana,
+              <br />
+              India.
+            </p>
           </div>
         </div>
 
-        <hr />
+        <hr className="border-secondary my-4" />
 
-        <div className="text-center">
-          © 2026 TechStore. All Rights Reserved.
+        <div className="row">
+          <div className="col-md-6">
+            <small className="text-secondary">
+              © {currentYear} TechStore. All Rights Reserved.
+            </small>
+          </div>
+
+          <div className="col-md-6 text-md-end">
+            <small className="text-secondary">
+              Built using Next.js, TypeScript & Bootstrap
+            </small>
+          </div>
         </div>
       </div>
     </footer>

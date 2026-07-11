@@ -1,0 +1,22 @@
+[
+  {
+    "name": "John Anderson",
+    "designation": "Founder & CEO",
+    "image": "https://randomuser.me/api/portraits/men/1.jpg"
+  },
+  {
+    "name": "Sarah Wilson",
+    "designation": "Product Manager",
+    "image": "https://randomuser.me/api/portraits/men/2.jpg"
+  },
+  {
+    "name": "David Miller",
+    "designation": "UI/UX Designer",
+    "image": "https://randomuser.me/api/portraits/men/3.jpg"
+  },
+  {
+    "name": "Emily Brown",
+    "designation": "Frontend Developer",
+    "image": "https://randomuser.me/api/portraits/men/4.jpg"
+  }
+]

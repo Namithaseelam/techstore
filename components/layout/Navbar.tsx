@@ -1,19 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 
 import Logo from "../common/Logo";
-
 import { useAuth } from "@/context/AuthContext";
 import { useCart } from "@/hooks/userCart";
 
 export default function Navbar() {
-  const router = useRouter();
+  const pathname = usePathname();
 
   const { user, logout } = useAuth();
 
   const { cartCount } = useCart();
+
+  const isActive = (href: string) =>
+    pathname === href ? "nav-link active fw-semibold text-primary" : "nav-link";
 
   return (
     <nav className="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
@@ -22,7 +24,6 @@ export default function Navbar() {
 
         <button
           className="navbar-toggler"
-          type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
         >
@@ -32,32 +33,32 @@ export default function Navbar() {
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto align-items-lg-center">
             <li className="nav-item">
-              <Link href="/" className="nav-link">
+              <Link href="/" className={isActive("/")}>
                 Home
               </Link>
             </li>
 
             <li className="nav-item">
-              <Link href="/products" className="nav-link">
+              <Link href="/products" className={isActive("/products")}>
                 Products
               </Link>
             </li>
 
             <li className="nav-item">
-              <Link href="/about" className="nav-link">
+              <Link href="/about" className={isActive("/about")}>
                 About
               </Link>
             </li>
 
             <li className="nav-item">
-              <Link href="/contact" className="nav-link">
+              <Link href="/contact" className={isActive("/contact")}>
                 Contact
               </Link>
             </li>
 
             <li className="nav-item me-lg-3">
               <Link href="/cart" className="nav-link position-relative">
-                <i className="bi bi-cart3 fs-4"></i>
+                <i className="bi bi-cart3 fs-5"></i>
 
                 <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
                   {cartCount}
@@ -74,13 +75,7 @@ export default function Navbar() {
                 </li>
 
                 <li className="nav-item">
-                  <button
-                    className="btn btn-outline-danger"
-                    onClick={() => {
-                      logout();
-                      router.push("/");
-                    }}
-                  >
+                  <button className="btn btn-outline-danger" onClick={logout}>
                     Logout
                   </button>
                 </li>

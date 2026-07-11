@@ -7,7 +7,7 @@ export default function NotFound() {
 
       <h2>Page Not Found</h2>
 
-      <p className="text-muted">The page you're looking for doesn't exist.</p>
+      <p className="text-muted">The page you&apos;re looking for doesn&apos;t exist.</p>
 
       <Link href="/" className="btn btn-primary">
         Back to Home

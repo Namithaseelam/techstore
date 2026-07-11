@@ -2,7 +2,6 @@ import ProductGrid from "@/components/product/ProductGrid";
 import {
     getFeaturedProducts
 } from "@/utils/productService";
-import { getAllProducts } from "@/utils/productService";
 
 export default function FeaturedProducts() {
   const featuredProducts = getFeaturedProducts();

@@ -8,7 +8,7 @@ export default function EmptyCart() {
       <h2 className="mt-4">Your Cart is Empty</h2>
 
       <p className="text-muted">
-        Looks like you haven't added any products yet.
+        Let&apos;s start shopping!
       </p>
 
       <Link href="/products" className="btn btn-primary mt-3">

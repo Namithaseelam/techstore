@@ -1,12 +1,18 @@
+"use client";
+
 import Image from "next/image";
+
 import { Product } from "@/types/product";
 import { formatCurrency } from "@/utils/formatCurrency";
+import { useCart } from "@/hooks/userCart";
 
 interface ProductDetailsProps {
   product: Product;
 }
 
 export default function ProductDetails({ product }: ProductDetailsProps) {
+  const { addToCart } = useCart();
+
   return (
     <div className="row g-5">
       <div className="col-lg-6 text-center">
@@ -17,6 +23,10 @@ export default function ProductDetails({ product }: ProductDetailsProps) {
           height={500}
           className="img-fluid rounded border p-3"
           priority
+          style={{
+            width: "100%",
+            height: "auto",
+          }}
         />
       </div>
 
@@ -48,6 +58,14 @@ export default function ProductDetails({ product }: ProductDetailsProps) {
             <li key={item}>{item}</li>
           ))}
         </ul>
+
+        <button
+          className="btn btn-primary btn-lg mt-4"
+          onClick={() => addToCart(product)}
+        >
+          <i className="bi bi-cart-plus me-2"></i>
+          Add to Cart
+        </button>
       </div>
     </div>
   );

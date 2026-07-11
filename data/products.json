@@ -1,0 +1,23 @@
+{
+  "id": 1,
+  "title": "MacBook Air M4",
+  "slug": "macbook-air-m4",
+  "category": "Laptop",
+  "brand": "Apple",
+  "price": 119999,
+  "discount": 10,
+  "rating": 4.8,
+  "stock": 20,
+  "image": "/images/macbook-air.jpg",
+  "images": [
+    "/images/macbook-air.jpg"
+  ],
+  "description": "Powerful lightweight laptop with Apple's M4 chip.",
+  "specifications": [
+    "13.6-inch Display",
+    "16GB RAM",
+    "512GB SSD",
+    "M4 Chip"
+  ],
+  "featured": true
+}

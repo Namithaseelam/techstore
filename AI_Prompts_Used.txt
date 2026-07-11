@@ -1,0 +1,111 @@
+# AI Assistance Log
+
+Project: TechStore – Mini Product Showcase Website
+
+The following prompts were used during the development of this project to assist with planning, implementation, debugging, optimization, and documentation.
+
+---
+
+### 1. Project Planning
+
+Design a scalable Next.js application using the App Router and TypeScript for a Mini Product Showcase Website. Follow SOLID and DRY principles, use reusable components, Bootstrap for styling, JSON data as the data source, and implement clean folder architecture.
+
+---
+
+### 2. Folder Structure
+
+Suggest a professional folder structure for a medium-sized Next.js application using the App Router, including reusable components, contexts, hooks, utilities, types, and static JSON data.
+
+---
+
+### 3. Component Architecture
+
+Design reusable React components for a product showcase website, including Navbar, Footer, Hero, Product Card, Product Details, Product Grid, Search, Filter, Cart, and Authentication.
+
+---
+
+### 4. Dynamic Routing
+
+Explain how to implement dynamic routing using the Next.js App Router for product detail pages with URL slugs and static page generation.
+
+---
+
+### 5. TypeScript
+
+Generate appropriate TypeScript interfaces for Product, Cart Item, User, and Team Member models.
+
+---
+
+### 6. State Management
+
+Recommend an approach for managing authentication and shopping cart state using React Context API and Local Storage in a Next.js application.
+
+---
+
+### 7. Shopping Cart
+
+Implement shopping cart functionality including add to cart, remove item, update quantity, clear cart, calculate totals, and persist cart data using Local Storage.
+
+---
+
+### 8. Authentication
+
+Implement a simple mock login and guest login flow using React Context API and Local Storage without a backend service.
+
+---
+
+### 9. Search and Filtering
+
+Implement client-side search, category filtering, and product sorting using static JSON data.
+
+---
+
+### 10. SEO
+
+Implement SEO best practices in Next.js using the Metadata API, semantic HTML, robots.ts, sitemap.ts, page titles, and meta descriptions.
+
+---
+
+### 11. Error Handling
+
+Create custom loading, error, and not-found pages using the Next.js App Router.
+
+---
+
+### 12. Bootstrap Integration
+
+Configure Bootstrap and Bootstrap Icons correctly in a Next.js App Router project and resolve responsive navigation issues.
+
+---
+
+### 13. Image Optimization
+
+Configure Next.js Image Optimization with external image sources using next.config.ts.
+
+---
+
+### 14. Code Quality
+
+Review the project structure for reusability, maintainability, adherence to SOLID and DRY principles, and suggest improvements where appropriate.
+
+---
+
+### 15. Debugging
+
+Assist in resolving development issues including routing problems, image loading, Local Storage persistence, Context API updates, ESLint warnings, and production build errors.
+
+---
+
+### 16. Documentation
+
+Generate professional project documentation including README.md with setup instructions, architectural decisions, implemented features, assumptions, limitations, and AI tools used.
+
+---
+
+### 17. Deployment
+
+Provide deployment guidance for publishing a Next.js application to Vercel, including updating metadata, robots.txt, sitemap.xml, and verifying production readiness.
+
+---
+
+AI was used as a development assistant for architectural guidance, implementation suggestions, debugging support, documentation, and learning purposes. All code was reviewed, integrated, tested, and adapted during the development of the project.

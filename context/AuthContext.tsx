@@ -3,9 +3,11 @@
 import {
   createContext,
   useContext,
+  useEffect,
   useState,
   ReactNode,
 } from "react";
+
 import { User } from "@/types/user";
 
 interface AuthContextType {
@@ -13,27 +15,29 @@ interface AuthContextType {
   login: (email: string) => void;
   loginAsGuest: () => void;
   logout: () => void;
+  loading: boolean;
 }
 
 const AuthContext = createContext<AuthContextType | null>(null);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [user, setUser] = useState<User | null>(() => {
-    if (typeof window === "undefined") {
-      return null;
-    }
+  const [user, setUser] = useState<User | null>(null);
+  const [loading, setLoading] = useState(true);
 
+  useEffect(() => {
     const storedUser = localStorage.getItem("user");
 
-    return storedUser ? JSON.parse(storedUser) : null;
-  });
+    if (storedUser) {
+      setUser(JSON.parse(storedUser));
+    }
+
+    setLoading(false);
+  }, []);
 
   const login = (email: string) => {
     const loggedUser: User = {
       name: email.split("@")[0],
-
       email,
-
       isGuest: false,
     };
 
@@ -45,9 +49,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const loginAsGuest = () => {
     const guest: User = {
       name: "Guest",
-
       email: "",
-
       isGuest: true,
     };
 
@@ -58,7 +60,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const logout = () => {
     localStorage.removeItem("user");
-
     setUser(null);
   };
 
@@ -69,6 +70,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         login,
         loginAsGuest,
         logout,
+        loading,
       }}
     >
       {children}
@@ -80,7 +82,7 @@ export function useAuth() {
   const context = useContext(AuthContext);
 
   if (!context) {
-    throw new Error("useAuth must be used inside AuthProvider");
+    throw new Error("useAuth must be used within AuthProvider");
   }
 
   return context;
